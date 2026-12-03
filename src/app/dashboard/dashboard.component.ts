@@ -1,7 +1,8 @@
 import { TestService } from './../services/test.service';
 import { Component, ElementRef, QueryList, ViewChild, ViewChildren } from '@angular/core';
 import { UserComponent } from './user/user.component';
-import { HeaderComponent } from './header/header.component';
+import {HeaderComponent} from '../components/header/header.component';
+import {ProductComponent} from './product/product.component';
 import {FooterComponent} from './footer/footer.component';
 import {CardComponent} from './card/card.component';
 import { UserSearchComponent } from './user-search/user-search.component';
@@ -10,7 +11,7 @@ import {map} from 'rxjs/operators';
 
 @Component({
   selector: 'app-dashboard',
-  imports: [HeaderComponent, UserComponent, FooterComponent, CardComponent,UserSearchComponent],
+  imports: [ UserComponent, FooterComponent, CardComponent,UserSearchComponent, HeaderComponent, ProductComponent],
   templateUrl: './dashboard.component.html',
   styleUrl: './dashboard.component.css'
 })
